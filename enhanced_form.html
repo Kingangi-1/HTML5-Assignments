@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Form and Media Showcase</title>
+    
+</head>
+<body>
+
+<header>
+    <h1>Brian Mutua Practice Webiste</h1>
+    <p>This page demonstrates HTML5 structure, media, lists, tables, and a complete form with built-in validation.</p>
+</header>
+
+<section>
+    <h2>Favorite Books</h2>
+    <ul>
+        <li>The River and the Source</li>
+        <li>When the Sun Goes Down</li>
+        <li>Things Fall Apart</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Top three favourite cities</h2>
+    <ol>
+        <li>Nairobi</li>
+        <li>Nakuru</li>
+        <li>Kisumu</li>
+    </ol>
+</section>
+
+<section>
+    <h2>Fruit Nutrition Table</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Fruit</th>
+                <th>Calories (per 100g)</th>
+                <th>Vitamin C (%)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Orange</td>
+                <td>47</td>
+                <td>89%</td>
+            </tr>
+            <tr>
+                <td>Banana</td>
+                <td>89</td>
+                <td>15%</td>
+            </tr>
+            <tr>
+                <td>Strawberry</td>
+                <td>33</td>
+                <td>97%</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section>
+    <h2>Media Section</h2>
+    <figure>
+        <img src="/exclusive.png" alt="Smart Image">
+        <figcaption>Sample placeholder image</figcaption>
+    </figure>
+    <audio controls>
+        <source src="/Verse 14.mp3" type="audio/mpeg">
+        Listen to our favourite music
+    </audio>
+    <br><br>
+    <video controls width="400">
+        <source src="/utomp3.com - Moyo Wangu by Patrick Kubuya dial 811406 to download this song.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+</section>
+
+<section>
+    <h2>Registration Form</h2>
+    <form novalidate>
+        
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required autocomplete="email">
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+254712345678" pattern="^\+?\d{10,15}$" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Account Details</legend>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required minlength="4" maxlength="15">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required minlength="6">
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" required minlength="6">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+            <label for="country">Country:</label>
+            <select id="country" name="country" required>
+                <option value="">-- Select Country --</option>
+                <option value="ke">Kenya</option>
+                <option value="us">United States</option>
+                <option value="fr">France</option>
+            </select>
+
+            <label>Subscribe to Newsletter:</label>
+            <input type="radio" id="yes" name="newsletter" value="yes" required> 
+            <label for="yes">Yes</label>
+            <input type="radio" id="no" name="newsletter" value="no"> 
+            <label for="no">No</label>
+            
+
+            <label for="interests">Interests:</label>
+            <input type="checkbox" id="tech" name="interests" value="tech">
+            <label for="tech">Technology</label>
+            <input type="checkbox" id="sports" name="interests" value="sports">
+            <label for="sports">Sports</label>
+            <input type="checkbox" id="music" name="interests" value="music">
+            <label for="music">Music</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Comments</legend>
+            <label for="comments">Your Message:</label>
+            <textarea id="comments" name="comments" rows="4" placeholder="Type your message here..."></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Terms & Conditions</legend>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">I agree to the <a href="#">terms and conditions</a>.</label>
+        </fieldset>
+
+        <input type="submit" value="Submit Form">
+        <input type="reset" value="Reset Form">
+
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Brian Mutua. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
